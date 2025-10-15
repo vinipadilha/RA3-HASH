@@ -11,6 +11,7 @@ public class Main {
     static final int M3 = 100_003;
     static final int[] MS = { M1, M2, M3 };
 
+
     // ===== IDs das funções hash =====
     static final int HASH_DIV = 1;
     static final int HASH_MUL = 2;
